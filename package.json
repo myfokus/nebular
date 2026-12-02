@@ -132,7 +132,9 @@
       "@angular/platform-browser-dynamic": "$@angular/platform-browser-dynamic"
     },
     "@grpc/grpc-js": "^1.13.6",
-    "cross-spawn": "^7.1.0"
+    "cross-spawn": "^7.1.0",
+    "http-proxy-middleware": "^4.2.2",
+    "terser": "^5.51.3"
   },
   "schematics": "./tools/dev-schematics/dist/collection.json"
 }
